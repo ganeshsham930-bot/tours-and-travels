@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book / Enquiry - Incredible India Tours</title>
+  <style>
+    body {
+      background-color: #fffef5;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      color: #333333;
+    }
+    h1 {
+      text-align: center;
+      color: #1a6b3c;
+      border: 2px solid #f0a500;
+      padding: 12px;
+      background-color: #eafff0;
+    }
+    h2 {
+      color: #c0392b;
+      border-left: 5px solid #f0a500;
+      padding-left: 10px;
+    }
+    .form-box {
+      background-color: #ffffff;
+      border: 1px solid #ccc;
+      padding: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    table {
+      width: 100%;
+    }
+    table td {
+      padding: 8px 5px;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    table td:first-child {
+      width: 38%;
+      font-weight: bold;
+      color: #333;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 95%;
+      padding: 6px;
+      border: 1px solid #aaa;
+      font-size: 13px;
+      background-color: #fffef5;
+    }
+    textarea {
+      height: 80px;
+      resize: vertical;
+    }
+    input[type="submit"] {
+      background-color: #1a6b3c;
+      color: white;
+      padding: 8px 22px;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    input[type="reset"] {
+      background-color: #c0392b;
+      color: white;
+      padding: 8px 22px;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+    .section-heading {
+      background-color: #1a6b3c;
+      color: white;
+      padding: 6px 10px;
+      font-size: 14px;
+      font-weight: bold;
+      margin: 12px 0 5px 0;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 10px;
+      background-color: #1a6b3c;
+      color: white;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>&#128203; Tour Booking &amp; Enquiry Form</h1>
+  <p style="text-align:center;"><i>Fill in the details below and our team will contact you within 24 hours.</i></p>
+  <hr>
+
+  <div class="form-box">
+    <form action="#" method="post">
+
+   
+      <div class="section-heading">&#128100; Personal Information</div>
+      <table>
+        <tr>
+          <td><label for="fname">Full Name:</label></td>
+          <td><input type="text" id="fname" name="fname" placeholder="Enter your full name" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email Address:</label></td>
+          <td><input type="email" id="email" name="email" placeholder="Enter your email"></td>
+        </tr>
+        <tr>
+          <td><label for="phone">Mobile Number:</label></td>
+          <td><input type="text" id="phone" name="phone" placeholder="Enter 10-digit mobile number"></td>
+        </tr>
+       
+        <tr>
+          <td>Gender:</td>
+          <td>
+            <input type="radio" name="gender" value="male" id="male">
+            <label for="male">Male</label>
+            &nbsp;&nbsp;
+            <input type="radio" name="gender" value="female" id="female">
+            <label for="female">Female</label>
+            &nbsp;&nbsp;
+            <input type="radio" name="gender" value="other" id="other">
+            <label for="other">Other</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="address">Home Address:</label></td>
+          <td><textarea id="address" name="address" placeholder="Enter your full address with city and pincode"></textarea></td>
+        </tr>
+         </table><br>
+        <div style="text-align:center;">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    
+
+      <div class="section-heading">&#9992; Travel Details</div>
+      <table>
+        <tr>
+          <td><label for="destination">Preferred Destination:</label></td>
+          <td>
+            <select id="destination" name="destination">
+              <option value="">-- Select Destination --</option>
+              <option value="agra">Agra &ndash; Taj Mahal</option>
+              <option value="jaipur">Jaipur &ndash; Pink City</option>
+              <option value="goa">Goa &ndash; Beach Paradise</option>
+              <option value="kerala">Kerala &ndash; Backwaters</option>
+              <option value="manali">Manali &ndash; Hill Station</option>
+              <option value="varanasi">Varanasi &ndash; Spiritual Tour</option>
+              <option value="andaman">Andaman Islands</option>
+              <option value="ladakh">Ladakh &ndash; Adventure</option>
+              <option value="golden">Golden Triangle Tour</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="travdate">Travel Date:</label></td>
+          <td><input type="date"><br><br></td>
+        </tr>
+        <tr>
+          <td><label for="persons">Number of Persons:</label></td>
+          <td><input type="text" id="persons" name="persons" placeholder="e.g. 2"></td>
+        </tr>
+        <tr>
+          <td>Travel Interests:</td>
+          <td>
+            <input type="checkbox" name="interest" value="heritage" id="heritage">
+            <label for="heritage">Heritage &amp; Culture</label><br>
+            <input type="checkbox" name="interest" value="beaches" id="beaches">
+            <label for="beaches">Beaches</label><br>
+            <input type="checkbox" name="interest" value="adventure" id="adventure">
+            <label for="adventure">Adventure Sports</label><br>
+            <input type="checkbox" name="interest" value="nature" id="nature">
+            <label for="nature">Nature &amp; Wildlife</label><br>
+            <input type="checkbox" name="interest" value="spiritual" id="spiritual">
+            <label for="spiritual">Spiritual &amp; Religious</label><br>
+            <input type="checkbox" name="interest" value="honeymoon" id="honeymoon">
+            <label for="honeymoon">Honeymoon</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="budget">Budget Range (&#8377;):</label></td>
+          <td>
+            <select id="budget" name="budget">
+              <option value="">-- Select Budget --</option>
+              <option value="low">Below &#8377;5,000</option>
+              <option value="med">&#8377;5,000 &ndash; &#8377;15,000</option>
+              <option value="high">&#8377;15,000 &ndash; &#8377;30,000</option>
+              <option value="luxury">Above &#8377;30,000</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="message">Special Requirements:</label></td>
+          <td><textarea id="message" name="message" placeholder="Any special requirements or queries..."></textarea></td>
+        </tr>
+      </table>
+
+      <br>
+      <div style="text-align:center;">
+        <input type="submit" value="Submit Enquiry">
+        <input type="reset" value="Reset Form">
+      </div>
+
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 Incredible India Tours &amp; Travels. All Rights Reserved.</p>
+  </div>
+
+</body>
+</html>
